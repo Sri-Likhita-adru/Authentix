@@ -1,22 +1,7 @@
-# Empowering-Investors-Hackathon
-
-## Submission Instruction:
-  1. Fork this repository
-  2. Create a folder with your Team Name
-  3. Upload all the code and necessary files in the created folder
-  4. Upload a **README.md** file in your folder with the below mentioned informations.
-  5. Generate a Pull Request with your Team Name. (Example: submission-XYZ_team)
-
-## README.md must consist of the following information:
-
-#### Team Name - TECH MILLENNIALS
 #### Problem Statement -  Identifying Misleading Claims
 Objective: Develop tools and models to identify influencers who make misleading claims about investment or trading in the securities market on digital platforms.
 
 Challenge: The rise of digital platforms has led to an influx of misleading investment claims made by self-proclaimed influencers. These false claims can lead to financial losses for unsuspecting investors. This challenge seeks solutions in the form of models, tools, and products that analyze and evaluate the credibility of influencers on digital platforms. Leveraging technologies like Gen Ai and Machine Learning, these solutions aim to detect and flag misleading claims, safeguarding investors from potential risks.
-
-
-#### Team Leader Email - pune20203.ad@rmkec.ac.in
 
 ## A Brief of the Prototype:
 
